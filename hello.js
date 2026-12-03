@@ -18,3 +18,12 @@ function needsWater(list) {
 }
 
 console.log("Water these:", needsWater(readings).map((p) => p.name));
+
+const moreReadings = [
+  { name: "Cactus", moisture: 10 },
+  { name: "Fern", moisture: 30 },
+  { name: "Peace Lily", moisture: 55 },
+];
+
+// Fern has moisture exactly 30. It should not need water yet because 30 is not below 30. I think 30 is the edge so the soil is still okay.
+console.log("Water these too:", needsWater(moreReadings).map((p) => p.name));
